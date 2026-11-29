@@ -29,8 +29,7 @@ interface ToolDefinition {
   name: string;
   desc: string;
   mounts: (
-    | string
-    | { source: string; target: string; type: string; [k: string]: any }
+    string | { source: string; target: string; type: string; [k: string]: any }
   )[];
   remoteEnv?: Record<string, string>;
 }

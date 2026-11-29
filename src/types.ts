@@ -33,12 +33,7 @@ export interface EditorFile {
 }
 
 export type Section =
-  | "presets"
-  | "general"
-  | "features"
-  | "ports"
-  | "mounts"
-  | "advanced";
+  "presets" | "general" | "features" | "ports" | "mounts" | "advanced";
 
 export interface DevContainerConfig {
   name: string;
@@ -80,11 +75,7 @@ export interface DevContainerConfig {
   otherPortsAttributes?: {
     label?: string;
     onAutoForward?:
-      | "notify"
-      | "openBrowser"
-      | "openPreview"
-      | "silent"
-      | "ignore";
+      "notify" | "openBrowser" | "openPreview" | "silent" | "ignore";
     elevateIfNeeded?: boolean;
     requireLocalPort?: boolean;
     protocol?: "http" | "https";
@@ -104,10 +95,7 @@ export interface DevContainerConfig {
   remoteUser?: string;
   updateRemoteUserUID?: boolean;
   userEnvProbe?:
-    | "none"
-    | "loginShell"
-    | "loginInteractiveShell"
-    | "interactiveShell";
+    "none" | "loginShell" | "loginInteractiveShell" | "interactiveShell";
   overrideCommand?: boolean;
   shutdownAction?: "none" | "stopContainer" | "stopCompose";
   init?: boolean;
